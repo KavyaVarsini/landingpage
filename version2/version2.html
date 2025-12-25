@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudySphere | Smart Study Planner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   <style>
+    body {
+        scroll-behavior: smooth;
+        background-color: #F8FAFC;
+        color: #1F2937;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(135deg, #4F46E5, #14B8A6);
+        color: white;
+        padding: 120px 20px;
+    }
+
+    /* Navbar */
+    .navbar-brand {
+        color: #4F46E5 !important;
+    }
+
+    .nav-link {
+        color: #1F2937 !important;
+        font-weight: 500;
+    }
+
+    .nav-link:hover {
+        color: #14B8A6 !important;
+    }
+
+    /* Cards */
+    .feature-card {
+        border-radius: 16px;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-8px);
+        transition: 0.3s;
+    }
+
+    /* Buttons */
+    .btn-primary {
+        background-color: #4F46E5;
+        border: none;
+    }
+
+    .btn-primary:hover {
+        background-color: #4338CA;
+    }
+
+    .btn-light {
+        color: #4F46E5;
+        font-weight: 600;
+    }
+
+    /* CTA */
+    .cta {
+        background: #EEF2FF;
+        color: #1F2937;
+    }
+
+    /* Footer */
+    footer {
+        background: #111827;
+        color: #E5E7EB;
+    }
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="#">StudySphere</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center" id="home">
+    <div class="container">
+        <h1 class="display-5 fw-bold">Plan Smart. Study Better. Succeed Faster.</h1>
+        <p class="lead mt-3">A smart study planning platform designed for college students.</p>
+        <a href="#features" class="btn btn-light btn-lg mt-4">Get Started</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-5" id="features">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Features</h2>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100 text-center p-3 shadow-sm">
+                    <img src="https://img.icons8.com/color/96/planner.png" class="mx-auto" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Smart Planner</h5>
+                        <p class="card-text">Create personalized daily and weekly study schedules.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100 text-center p-3 shadow-sm">
+                    <img src="https://img.icons8.com/color/96/combo-chart--v1.png" class="mx-auto" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Progress Tracking</h5>
+                        <p class="card-text">Track your learning progress and performance easily.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100 text-center p-3 shadow-sm">
+                    <img src="https://img.icons8.com/color/96/alarm.png" class="mx-auto" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Smart Reminders</h5>
+                        <p class="card-text">Never miss assignments, exams, or deadlines.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="bg-light py-5" id="how">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">How It Works</h2>
+        <div class="row text-center">
+
+            <div class="col-md-4">
+                <img src="https://img.icons8.com/color/96/add-user-male.png" alt="">
+                <h5 class="mt-3">Sign Up</h5>
+                <p>Create your free StudySphere account.</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://img.icons8.com/color/96/task.png" alt="">
+                <h5 class="mt-3">Plan</h5>
+                <p>Set goals and plan your study schedule.</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://img.icons8.com/color/96/goal.png" alt="">
+                <h5 class="mt-3">Succeed</h5>
+                <p>Track progress and improve consistently.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta py-5 text-center" id="contact">
+    <div class="container">
+        <h2 class="fw-bold">Start Your Smart Study Journey Today</h2>
+        <p class="mt-3">Join thousands of students using StudySphere.</p>
+        <button class="btn btn-primary btn-lg mt-3">Join Now</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2025 StudySphere. All Rights Reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
